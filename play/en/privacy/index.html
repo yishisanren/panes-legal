@@ -28,7 +28,7 @@
     <section>
       <h2>What this edition does not include</h2>
       <p>The Google Play edition has no recent files, clipboard history, system wallpaper reading, daily automatic device status reports or in-app self-update.</p>
-      <p>If you install the Google Play edition over the edition from the developer’s website, the local clipboard history, temporary delivery cache and trial copies in system settings left by that edition are cleared automatically.</p>
+      <p>If you install the Google Play edition over the edition from the developer’s website, the local clipboard history, temporary delivery cache and leftover wallpaper cache are cleared automatically, and trial copies in system settings are cleared automatically once the local system service is connected and authorized.</p>
     </section>
     <section>
       <h2>Purchases through Google Play</h2>
@@ -37,18 +37,18 @@
     </section>
     <section>
       <h2>Moving an earlier unlock code (existing customers only)</h2>
-      <p>This applies only if you previously bought an unlock code for Panes (root edition) or Panes Lite. Only when you choose “Paste unlock code” or “Restore license” does the app read device identifiers (such as the serial number and media DRM ID) and derive a machine code that cannot be turned back into those identifiers.</p>
-      <p>The app sends the license service the machine code and related derived values, the app build version and, when validating or renewing, the unlock code. The server also receives connection information such as your IP address. After a successful check the app usually renews it once a day when you open it, and again if the local receipt is missing or the app has been updated. The license service keeps the original order and issue records for that code, to validate and restore it, revoke refunded codes and prevent misuse.</p>
+      <p>This applies only if you previously bought an unlock code for Panes (root edition) or Panes Lite. Users who unlock through a new Google Play purchase (with no saved earlier code on the device) never have device identifiers read for machine codes.</p>
+      <p>When first moving an earlier unlock code, the app reads device identifiers (serial number and media DRM ID) to derive a one-way machine code only after you tap “Paste unlock code” or “Restore license”. Once an earlier unlock code is saved on this device (including after installing over the website edition with a saved code), opening the app or unlock page verifies the saved code against local device identifiers and, when online renewal is due (typically once a day, after an update or when the local receipt is missing), sends the license service the machine code and related derived values, app build version and unlock code; the server also receives connection information such as your IP address. The license service keeps the original order and issue records for that code, to validate and restore it, revoke refunded codes and prevent misuse.</p>
     </section>
     <section>
       <h2>Diagnostics and public feedback</h2>
       <p>Diagnostic logs and system file packages are created only when you export them. They are saved to your Downloads folder and are never sent automatically. Logs can include the app version, phone model, system version and Panes runtime events.</p>
-      <p>A GitHub issue and any attachment you choose to upload are visible to everyone. Check them before submitting. Use the private form below for payments, refund disputes and earlier unlock codes, and never post order numbers, receipts or unlock codes in public.</p>
+      <p>When you tap “Report a bug” or “Feature suggestion”, opening the GitHub form URL prefills the app version, phone manufacturer/model and Android/ROM version (never a machine code, and no log attachments are uploaded automatically). Content and any attachment you upload become public only when you submit the issue; check them before submitting. Use the private form below for payments, refund disputes and earlier unlock codes, and never post order numbers, receipts or unlock codes in public.</p>
     </section>
     <section>
       <h2>Third-party services</h2>
       <p>Google Play and Google Play Billing: purchases, entitlement checks and refunds. The Billing Library includes Google’s data transport component (Google Data Transport), which sends Google diagnostic information about the operation of the billing service. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-      <p>GitHub: only when you choose to submit public feedback. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <p>GitHub: only when you choose to open the feedback or suggestion form and submit public feedback. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
       <p>The developer’s own license service and support back end: only when an existing customer chooses to move an earlier unlock code, or when you contact support through the private form. The infrastructure includes Cloudflare, Vercel, GitHub Pages, private storage and a private Feishu form. The hosts of these policy pages also receive your IP address and browser connection information when you visit. These providers may process information outside your country.</p>
     </section>
     <section>
